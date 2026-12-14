@@ -102,6 +102,7 @@ body {
 .activity-03 { grid-area: activity03; }
 .activity-04 { grid-area: activity04; }
 .activity-05 { grid-area: activity05; }
+.activity-06 { grid-area: activity06; }
 
 .activity-icon {
     color: #2f6ecb;
